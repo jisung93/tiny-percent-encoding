@@ -1,0 +1,17 @@
+{
+  "name": "tiny-percent-encoding",
+  "version": "0.1.0",
+  "description": "Converts strings to and from percent-encoded form, letting you pick plus or %20 for spaces.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "BSD-3-Clause",
+  "dependencies": {}
+}
